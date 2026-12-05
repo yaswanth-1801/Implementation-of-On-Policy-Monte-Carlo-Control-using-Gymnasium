@@ -281,8 +281,6 @@ plt.show()
 env.close()
 ```
 
----
-
 ## Output
 
 ## Final Q-table:
