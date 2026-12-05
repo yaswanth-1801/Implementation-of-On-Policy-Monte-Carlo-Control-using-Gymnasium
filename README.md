@@ -1,4 +1,4 @@
-<img width="892" height="580" alt="image" src="https://github.com/user-attachments/assets/d375dc9d-3dcb-4671-b63e-1b19b2a55d7b" /># Implementation-of-On-Policy-Monte-Carlo-Control-using-Gymnasium
+# Implementation-of-On-Policy-Monte-Carlo-Control-using-Gymnasium
 ---
 
 ## Aim
@@ -285,7 +285,6 @@ env.close()
 
 ## Output
 
-```text
 Final Q-table:
 <img width="376" height="165" alt="image" src="https://github.com/user-attachments/assets/c029122e-7704-46d8-b8f4-263b7880d921" />
 
@@ -300,13 +299,10 @@ Learned Policy:
 <img width="473" height="177" alt="image" src="https://github.com/user-attachments/assets/ad8b6709-15d3-4cc8-9d72-28af65bd9365" />
 
 
-
-
-
-
 Average reward over last 1000 episodes:
 <img width="485" height="26" alt="image" src="https://github.com/user-attachments/assets/9b022330-87f8-4dd6-9f0f-76b4b550151b" />
 
+Learning Curve:
 <img width="867" height="578" alt="image" src="https://github.com/user-attachments/assets/346e5820-ee4d-4acb-9697-fe094749ac87" />
 
 ```
